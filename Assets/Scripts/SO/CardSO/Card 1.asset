@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c0cd520469c08c459f16468696289c1, type: 3}
+  m_Name: Card 1
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  id: 1
+  cardName: Card 1
+  cost: 2
+  power: 3
+  ability: {fileID: 11400000, guid: 99bde23d18ab9e34a862a6af076c6679, type: 2}

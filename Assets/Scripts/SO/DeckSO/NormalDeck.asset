@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84f36f9ce97a4f846a8f238cec619b05, type: 3}
+  m_Name: NormalDeck
+  m_EditorClassIdentifier: Assembly-CSharp::DeckData
+  cards:
+  - {fileID: 11400000, guid: 1cd5edf732ca04944a6c53742948d974, type: 2}
+  - {fileID: 11400000, guid: 4a3f849b51d4e354292e3bcac15450dc, type: 2}
+  - {fileID: 11400000, guid: 8cdd2f0f9416671438466525d3fb3b4c, type: 2}
+  - {fileID: 11400000, guid: 759c6441e3e6b8e4689d72314a52179a, type: 2}
+  - {fileID: 11400000, guid: c9b243c85c4045846af01b3b4ed58cfa, type: 2}
+  - {fileID: 11400000, guid: 400a0413db90812418cda86f0ce7d18c, type: 2}
+  - {fileID: 11400000, guid: 0f41e767c94edd64dbf9d733472dce27, type: 2}
+  - {fileID: 11400000, guid: 3cd40543c0803e640a8a2311ea9510f3, type: 2}
+  - {fileID: 11400000, guid: 6ab341bd21595604aabbf089c32f8aa6, type: 2}
+  - {fileID: 11400000, guid: 3c4f14ca6bb5a6f4ca17acadbbb36cb8, type: 2}
+  - {fileID: 11400000, guid: ac6a812d55a7fa547afd3e67d4cc8780, type: 2}
+  - {fileID: 11400000, guid: ce5d5624e1c5cd244a908b81bf7f0725, type: 2}
+  - {fileID: 11400000, guid: 28c503f247d1ed249ba3156bdec30f38, type: 2}
+  - {fileID: 11400000, guid: adb9a287838ea6d4db393489a7313d1c, type: 2}
+  - {fileID: 11400000, guid: 413fcf26934229647b96826ab16b90cf, type: 2}
